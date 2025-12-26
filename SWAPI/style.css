@@ -1,0 +1,106 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap');
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BACKGROUND */
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #111 0%, #000 60%);
+  color: #feda4a;
+  font-family: 'Orbitron', sans-serif;
+  text-align: center;
+  padding: 30px;
+}
+
+/* TITLE */
+h1 {
+  font-size: 3rem;
+  margin-bottom: 25px;
+  text-shadow: 0 0 15px #feda4a;
+  animation: glow 2s infinite alternate;
+}
+
+/* BUTTONS */
+button {
+  background: transparent;
+  color: #feda4a;
+  border: 2px solid #feda4a;
+  padding: 12px 20px;
+  margin: 8px;
+  font-size: 1rem;
+  font-family: 'Orbitron', sans-serif;
+  cursor: pointer;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #feda4a;
+  color: #000;
+  box-shadow: 0 0 15px #feda4a;
+  transform: scale(1.05);
+}
+
+/* OUTPUT GRID */
+#output {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 10px;
+}
+
+/* CARDS */
+.card {
+  background: linear-gradient(145deg, #111, #1c1c1c);
+  border: 1px solid #feda4a;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(254, 218, 74, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 0 25px rgba(254, 218, 74, 0.7);
+}
+
+/* CARD TITLE */
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  text-shadow: 0 0 5px #feda4a;
+}
+
+/* LOADING TEXT */
+#output:empty::before {
+  content: "✨ Select a category to explore the galaxy ✨";
+  font-size: 1.1rem;
+  color: #aaa;
+}
+
+/* GLOW ANIMATION */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #feda4a;
+  }
+  to {
+    text-shadow: 0 0 25px #feda4a;
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+  button {
+    width: 90%;
+  }
+}
